@@ -1,0 +1,16 @@
+{
+ "input": "float32 or uint8 (int8 model) RGB 0-255, NHWC",
+ "size": 224,
+ "classes": [
+  "Black_rot",
+  "Esca",
+  "Leaf_blight",
+  "healthy"
+ ],
+ "backbone": "mnv3_large",
+ "outputs_xai_model": [
+  "probabilities",
+  "feature_map (7, 7, 960)"
+ ],
+ "gradcampp": "see gradcampp_analytic(); uses head_W.npy"
+}
