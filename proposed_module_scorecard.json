@@ -1,0 +1,10 @@
+{
+ "proposed_arm": "learn1+standard",
+ "baseline_arm": "none+standard",
+ "clean_acc_baseline": 0.9983525535420099,
+ "clean_acc_proposed": 1.0,
+ "mcnemar_p": 1.0,
+ "mca_unseen_baseline": 0.9410214168039538,
+ "mca_unseen_proposed": 0.949324546952224,
+ "latency_overhead_pct": 126.16164373073869
+}

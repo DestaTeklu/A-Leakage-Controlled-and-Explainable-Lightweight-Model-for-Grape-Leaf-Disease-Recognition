@@ -1,0 +1,3 @@
+model,mCA_all,mCA_seen,mCA_unseen
+baseline,0.9547,0.9775,0.941
+proposed,0.9509,0.9535,0.9493
